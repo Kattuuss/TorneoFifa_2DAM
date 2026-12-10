@@ -1,3 +1,6 @@
 <Solution>
-  <Project Path="FifaApp/FifaApp.csproj" />
+  <Project Path="FifaApp/FifaApp.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+  <Project Path="FifaCore/FifaCore.csproj" />
 </Solution>
